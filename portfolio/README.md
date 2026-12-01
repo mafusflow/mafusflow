@@ -1,0 +1,27 @@
+# MafusFlow — Technical Portfolio
+
+This directory is the public documentation hub for selected automation projects. It complements the [visual portfolio on Behance](https://www.behance.net/mafus_flow).
+
+## Project catalog
+
+| Project | Focus | Documentation classification |
+|---|---|---|
+| InvoiceFlow AI | Invoice ingestion, extraction and validation | Portfolio implementation |
+| MJS HVAC | Appointment automation and voice receptionist architecture | Tested appointment workflows; voice integration not fully verified |
+| AI Lead Generation & CRM Agent | Lead qualification, CRM synchronization and follow-ups | Portfolio project |
+| Nexus Personal AI Agent | Personal assistant and task automation | Portfolio prototype |
+| Business Multi-Agent System | Coordinated agents and business workflows | Portfolio prototype |
+| Autonomous E-Commerce Triage & Resolution System | Support triage and issue routing | Concept / prototype scope |
+
+## Future case studies
+
+HireSignal AI, RecruitFlow AI Enterprise, SocialFlow AI and LeadFlow AI are reserved for later detailed documentation. No production-readiness or deployment claims are made here.
+
+## Documentation structure
+
+Each future case study will cover the problem, scope, architecture, integrations, validation evidence, limitations and business objectives. Implementation claims will be distinguished from planned functionality.
+
+The public documentation does not contain private source code, credentials, client records or live integration endpoints.
+
+- [Publishing standards](../docs/portfolio-publishing-standards.md)
+- [MafusFlow profile](https://github.com/mafusflow)
