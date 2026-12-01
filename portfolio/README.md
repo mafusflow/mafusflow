@@ -9,7 +9,7 @@ This directory is the public documentation hub for selected automation projects.
 | [InvoiceFlow AI](invoiceflow-ai/README.md) | Invoice ingestion, extraction and validation | Portfolio implementation |
 | [MJS HVAC](mjs-hvac/README.md) | Appointment automation and voice receptionist architecture | Tested appointment workflows; voice integration not fully verified |
 | [AI Lead Generation & CRM Agent](ai-lead-generation-crm-agent/README.md) | Lead qualification, CRM synchronization and follow-ups | Portfolio project |
-| Nexus Personal AI Agent | Personal assistant and task automation | Portfolio prototype |
+| [Nexus Personal AI Agent](nexus-personal-ai-agent/README.md) | Personal assistant and task automation | Portfolio prototype |
 | Business Multi-Agent System | Coordinated agents and business workflows | Portfolio prototype |
 | Autonomous E-Commerce Triage & Resolution System | Support triage and issue routing | Concept / prototype scope |
 
