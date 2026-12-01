@@ -139,6 +139,20 @@ These projects include portfolio implementations, prototypes and systems under d
 
 ---
 
+## GitHub Activity
+
+Follow my development activity directly on GitHub. The native contribution graph on my profile reflects activity recorded by GitHub, subject to contribution eligibility and privacy settings.
+
+| Development activity | Explore |
+|---|---|
+| Contribution calendar and activity history | [View GitHub contributions](https://github.com/mafusflow#contribution-activity) |
+| Public repositories and technical resources | [Browse repositories](https://github.com/mafusflow?tab=repositories) |
+| Profile development and version history | [View portfolio commits](https://github.com/mafusflow/mafusflow/commits/main/) |
+
+Selected project source repositories remain private. Public case studies are available in my [Behance portfolio](https://www.behance.net/mafus_flow).
+
+---
+
 ## Professional Opportunities
 
 I am open to:
