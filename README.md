@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/mafusflow-banner.svg" alt="MafusFlow — AI Agent and Automation Developer" width="100%" />
+
 # MAFUSFLOW
 
 ### AI Agent & Automation Developer
