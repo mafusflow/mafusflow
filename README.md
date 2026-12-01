@@ -108,7 +108,7 @@ My approach combines business process analysis, system architecture, workflow de
 
 These projects include portfolio implementations, prototypes and systems under development. Selected source repositories remain private.
 
-**[Explore my complete portfolio on Behance](https://www.behance.net/mafus_flow)**
+**[Technical portfolio index](portfolio/README.md)** · **[Explore my complete portfolio on Behance](https://www.behance.net/mafus_flow)**
 
 ---
 
