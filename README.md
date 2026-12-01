@@ -101,7 +101,7 @@ My approach combines business process analysis, system architecture, workflow de
 | RecruitFlow AI Enterprise | Recruitment automation platform under development |
 | LeadFlow AI | Sales intelligence and CRM automation platform |
 | SocialFlow AI | Social media content workflow automation |
-| AI Lead Generation & CRM Agent | Lead qualification, CRM synchronization and follow-ups |
+| [AI Lead Generation & CRM Agent](portfolio/ai-lead-generation-crm-agent/README.md) | Lead qualification, CRM synchronization and follow-ups |
 | Nexus Personal AI Agent | Personal AI assistant and task automation |
 | Business Multi-Agent System | Multi-agent business workflow orchestration |
 | Autonomous E-Commerce System | E-commerce support triage and resolution automation |
