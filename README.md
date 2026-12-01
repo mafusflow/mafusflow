@@ -103,7 +103,7 @@ My approach combines business process analysis, system architecture, workflow de
 | SocialFlow AI | Social media content workflow automation |
 | [AI Lead Generation & CRM Agent](portfolio/ai-lead-generation-crm-agent/README.md) | Lead qualification, CRM synchronization and follow-ups |
 | [Nexus Personal AI Agent](portfolio/nexus-personal-ai-agent/README.md) | Personal AI assistant and task automation |
-| Business Multi-Agent System | Multi-agent business workflow orchestration |
+| [Business Multi-Agent System](portfolio/business-multi-agent-system/README.md) | Multi-agent business workflow orchestration |
 | Autonomous E-Commerce System | E-commerce support triage and resolution automation |
 
 These projects include portfolio implementations, prototypes and systems under development. Selected source repositories remain private.
