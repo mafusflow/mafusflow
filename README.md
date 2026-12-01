@@ -95,7 +95,7 @@ My approach combines business process analysis, system architecture, workflow de
 
 | Project | Description |
 |---|---|
-| InvoiceFlow AI | Intelligent invoice processing and document automation |
+| [InvoiceFlow AI](portfolio/invoiceflow-ai/README.md) | Intelligent invoice processing and document automation |
 | MJS HVAC | AI voice receptionist and appointment automation |
 | HireSignal AI | Recruitment and interview scheduling automation |
 | RecruitFlow AI Enterprise | Recruitment automation platform under development |
