@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">MafusFlow — AI Agent and Automation Developer</title>
+  <desc id="desc">Midnight navy and cyan developer banner with a stylized MF monogram and connected workflow nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071120"/><stop offset="1" stop-color="#101b38"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#28d9ed"/><stop offset=".6" stop-color="#4f78ff"/><stop offset="1" stop-color="#a778fa"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#16cce5" stop-opacity=".17"/><stop offset="1" stop-color="#16cce5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ab8ec" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="19" fill="url(#bg)" stroke="#263858"/>
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#grid)"/>
+  <ellipse cx="940" cy="134" rx="275" ry="140" fill="url(#halo)"/>
+  <path d="M2 267C204 222 312 307 515 265S874 237 1198 255" fill="none" stroke="url(#accent)" stroke-opacity=".24" stroke-width="12"/>
+  <path d="M2 267C204 222 312 307 515 265S874 237 1198 255" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  <path d="M2 283C245 250 345 312 588 279S966 265 1198 282" fill="none" stroke="#7a71f9" stroke-opacity=".35"/>
+  <g transform="translate(54 54)">
+    <path d="M0 58V0H13L37 29L61 0H74V58H58V24L37 49L16 24V58Z" fill="#f4f8ff"/>
+    <path d="M85 0H131L123 14H101V25H121L113 39H101V58H85Z" fill="#2bd6ec"/>
+  </g>
+  <path d="M208 54V112" stroke="#40536e"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="230" y="95" font-size="48" font-weight="800" letter-spacing="1" fill="#f4f8ff">MAFUS<tspan fill="#2bd6ec">FLOW</tspan></text>
+    <text x="55" y="157" font-size="25" font-weight="600" fill="#e5edf9">AI Agent &amp; Automation Developer</text>
+    <text x="55" y="190" font-size="15" fill="#a9bbd3" letter-spacing=".25">Intelligent agents. Connected systems. Business automation.</text>
+    <text x="55" y="229" font-size="15" font-weight="600" fill="#76e4f0">n8n  ·  Make.com  ·  Zapier  ·  Claude  ·  OpenAI</text>
+  </g>
+  <g stroke="#3babc9" stroke-width="1.7" fill="none">
+    <path d="M827 79H874Q891 79 891 96V120H925"/>
+    <path d="M827 202H874Q891 202 891 185V160H925"/>
+    <path d="M1011 120H1041V79H1072"/>
+    <path d="M1011 160H1041V202H1072"/>
+    <path d="M968 183V228"/>
+  </g>
+  <g fill="#10243a" stroke="#3c91ad" stroke-width="1.3">
+    <rect x="718" y="55" width="109" height="48" rx="9"/>
+    <rect x="718" y="178" width="109" height="48" rx="9"/>
+    <rect x="1072" y="55" width="80" height="48" rx="9"/>
+    <rect x="1072" y="178" width="80" height="48" rx="9"/>
+    <rect x="925" y="98" width="86" height="85" rx="15" stroke="#37d5e8" stroke-width="2"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="13" font-weight="600" fill="#cde6f5">
+    <text x="772.5" y="84">TRIGGERS</text><text x="772.5" y="207">WORKFLOWS</text>
+    <text x="1112" y="84">APIs</text><text x="1112" y="207">CRM</text>
+    <text x="968" y="170" fill="#77e9f4" font-size="11">AI AGENT</text>
+  </g>
+  <g fill="none" stroke="#77e9f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="949" y="118" width="38" height="29" rx="7"/>
+    <path d="M968 118V110M945 127V138M991 127V138M961 140H975"/>
+    <circle cx="960" cy="130" r="1.8" fill="#77e9f4"/><circle cx="976" cy="130" r="1.8" fill="#77e9f4"/>
+  </g>
+  <g fill="#2bd6ec"><circle cx="827" cy="79" r="3"/><circle cx="827" cy="202" r="3"/><circle cx="1072" cy="79" r="3"/><circle cx="1072" cy="202" r="3"/><circle cx="968" cy="228" r="3"/></g>
+</svg>
