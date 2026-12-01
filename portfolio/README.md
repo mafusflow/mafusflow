@@ -11,7 +11,7 @@ This directory is the public documentation hub for selected automation projects.
 | [AI Lead Generation & CRM Agent](ai-lead-generation-crm-agent/README.md) | Lead qualification, CRM synchronization and follow-ups | Portfolio project |
 | [Nexus Personal AI Agent](nexus-personal-ai-agent/README.md) | Personal assistant and task automation | Portfolio prototype |
 | [Business Multi-Agent System](business-multi-agent-system/README.md) | Coordinated agents and business workflows | Portfolio prototype |
-| Autonomous E-Commerce Triage & Resolution System | Support triage and issue routing | Concept / prototype scope |
+| [Autonomous E-Commerce Triage & Resolution System](autonomous-ecommerce-system/README.md) | Support triage and issue routing | Concept / prototype scope |
 
 ## Future case studies
 
@@ -19,7 +19,7 @@ HireSignal AI, RecruitFlow AI Enterprise, SocialFlow AI and LeadFlow AI are rese
 
 ## Documentation structure
 
-Each future case study will cover the problem, scope, architecture, integrations, validation evidence, limitations and business objectives. Implementation claims will be distinguished from planned functionality.
+Each case study covers the problem, scope, architecture, integrations, validation evidence, limitations and business objectives. Implementation claims will be distinguished from planned functionality.
 
 The public documentation does not contain private source code, credentials, client records or live integration endpoints.
 
