@@ -97,7 +97,7 @@ My approach combines business process analysis, system architecture, workflow de
 |---|---|
 | [InvoiceFlow AI](portfolio/invoiceflow-ai/README.md) | Intelligent invoice processing and document automation |
 | [MJS HVAC](portfolio/mjs-hvac/README.md) | AI voice receptionist and appointment automation |
-| HireSignal AI | Recruitment and interview scheduling automation |
+| [HireSignal AI](https://github.com/mafusflow/hiresignal-ai) | Recruitment lead intelligence, vacancy research and outreach preparation · [Live portfolio & demo](https://mafusflow.github.io/hiresignal-ai/) |
 | RecruitFlow AI Enterprise | Recruitment automation platform under development |
 | LeadFlow AI | Sales intelligence and CRM automation platform |
 | SocialFlow AI | Social media content workflow automation |
